@@ -66,20 +66,13 @@ Displays telemetry values, satellite status, orbit visualization, and communicat
 6. Telemetry Data Logger
 
 Records received telemetry data, displays historical records, and supports CSV export.
+### Project Screenshots
 
-📸 Project Screenshots
+- **Satellite Orbit:** [![Satellite Orbit](screenshots/satellite_orbit.png)](screenshots/satellite_orbit.png)
+- **Communication Link Analysis:** [![Communication Link Analysis](screenshots/link_analysis.png)](screenshots/link_analysis.png)
+- **ESP32 Wokwi Simulation:** [![ESP32 Wokwi Simulation](screenshots/esp32_wokwi_simulation.png)](screenshots/esp32_wokwi_simulation.png)
+-
 
-Satellite Orbit Visualization
-
-"Satellite Orbit" (screenshots/01_satellite_orbit.png)
-
-Communication Link Analysis
-
-"Communication Link Analysis" (screenshots/02_link_analysis.png)
-
-ESP32 Wokwi Simulation
-
-"ESP32 Wokwi Simulation" (screenshots/03_wokwi_simulation.png)
 
 🚀 Project Applications
 
